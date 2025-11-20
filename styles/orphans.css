@@ -1,0 +1,31 @@
+body{
+    background-image: url(../images/background/orphans\ background.png);
+    
+    height: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.donation-button-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+    padding: 20px 20px;
+    
+    
+}
+
+.donation-button-wrapper> .donation-button{
+    font-weight: bolder;
+    font-size: 30px;
+    background-color: red;
+}
+
+.donation-button-wrapper> .donation-button a{
+    text-decoration: none;
+    
+}
+

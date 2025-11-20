@@ -1,0 +1,241 @@
+.payment-form-1 {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.payment-form-1 h2 {
+    text-align: center;
+    color: #0a0000;
+    margin-bottom: 25px;
+}
+
+/* Input group styling */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    width: calc(100% - 20px); /* Adjust for padding */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Specific styling for card number and expiry */
+.card-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.card-details .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* CVV field styling */
+.cvv-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cvv-info .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.cvv-info .tooltip-icon {
+    font-size: 18px;
+    color: #888;
+    cursor: help;
+}
+
+/* Submit button styling */
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive adjustments (optional) */
+@media (max-width: 600px) {
+    .card-details {
+        flex-direction: column;
+    }
+}
+
+.card-payment-container{
+    padding-bottom: 30px;
+}
+
+/* Basic Reset and Box Sizing */
+
+.momo-payment-container {
+    background-color: #f5d002;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    /* Ensures it stays centered on larger screens, but responsive */
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    /* Ensures input fields are easy to tap and type in on mobile */
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #007bff; /* Highlight focus with a brand color */
+}
+
+.pay-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #0056b3; /* A general blue, can be changed to brand color */
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    /* Large, prominent button for easy tapping */
+}
+
+.pay-button:hover {
+    background-color: #004494;
+}
+
+.security-info {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #888;
+}
+
+.lock-icon {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* Responsive considerations for smaller screens */
+@media (max-width: 768px) {
+    .payment-container {
+        width: 95%; /* Adjust container width for better fit on small screens */
+        padding: 20px;
+    }
+    body {
+        padding: 10px;
+    }
+}
+
+/* .momo-payment-form .hidden {
+    display: contents;
+} */
+
+
+input[type="checkbox"] {
+    position: absolute; /* or display: none; */
+    opacity: 0;
+    pointer-events: none; /* Prevents interaction */
+}
+
+/* Style the label to look like a button */
+.momo-button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #f5d002;
+    color: black;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 10px;
+    transition:0.3s ;
+}
+
+.button {
+    background-color: #f5d002;
+    color: black;
+}
+
+
+/* Hide the "Hide Form" button initially */
+.hide-form-button {
+    display: none;
+}
+
+.payment-form
+/* When the checkbox is checked, show the form container */
+input[type="checkbox"]:checked ~ .momo-form-container {
+    display: block;
+}
+
+/* When the checkbox is checked, hide the "Show Form" button and show the "Hide Form" button */
+input[type="checkbox"]:checked + .show-form-button {
+    display: none;
+}
+
+input[type="checkbox"]:checked ~ .momo-form-container .hide-form-button {
+    display: inline-block;
+}

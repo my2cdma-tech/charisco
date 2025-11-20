@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Condensed&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script src="https://kit.fontawesome.com/4be8e2a2e9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/homepage.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/skewed-header.css">
+    <link rel="stylesheet" href="styles/page.container.css">
+    <link rel="stylesheet" href="styles/helper.css">
+    <link rel="stylesheet" href="styles/payment.css">   
+    <link rel="stylesheet" href="styles/payment-form.css">   
+    <link rel="stylesheet" href="styles/buttons.css">   
+  
+</head>
+<body>
+    <div class="skewed-header">
+        <div class="header-background" style="background-image: url( images/squares/payment\ skew\ background.webp);">
+            
+        </div>
+        <div class="skewed-header-wrapper">
+            <div class="skewed-header-content">
+             
+            
+                <div class="heading-wrapper">
+                    <h1>Payment
+                        
+                    </h1>
+                </div>
+                <div class="link-wrapper">
+                    <div class="nav-link">
+                    <a href="index.html">Home</a>
+                    </div>
+                    
+                    <div class="nav-link">
+                    <a href="about.html">About</a>
+                    </div>
+
+                    <div class="nav-link">
+                    <a href="menu.html">Menu</a>
+                    </div>
+
+        
+                    <div class="nav-link">
+                    <a href="Contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-container">
+        <div class="contact-grid-wrapper">   
+            <div class="company-metadata-sidebar-wrapper">
+                <div class="logo">
+                    <img src="images/logos/supreme logo.png" alt="logo">
+                </div>
+                    
+                
+                <div class="company-details-wrapper">
+                    <i class="fas fa-map-marker-alt"></i>
+
+                    <div>
+                        Any street <br> scottsdale, AZ, 85251
+                    </div>
+                    
+                </div>
+                <div class="company-details-wrapper">
+                    <i class="fas fa-phone-volume"></i>
+
+                    <div>
+                        555 555 5555
+                    </div>
+                    
+                </div>
+                <div class="company-details-wrapper">
+                    <i class="far fa-clock"></i>
+
+                    <div>
+                        10 AM - MIDNIGHT
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="payment-container">
+                <div class="card-payment-container">
+                    <div class="form" id="payment-form-1">                            
+                        <div class="form-group">
+                            <label for="card-number">Card Number</label>
+                            <input type="text" id="card-number" name="card-number" placeholder="•••• •••• •••• ••••" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="card-holder-name">Card Holder Name</label>
+                            <input type="text" id="card-holder-name" name="card-holder-name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="expiry-month">Expiry Month</label>
+                            <input type="text" id="expiry-month" name="expiry-month" placeholder="MM" maxlength="2" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="expiry-year">Expiry Year</label>
+                            <input type="text" id="expiry-year" name="expiry-year" placeholder="YY" maxlength="2" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" name="cvv" placeholder="•••" maxlength="3" required>
+                        </div>
+
+                        <button type="submit">Pay Now</button>
+                    </div>
+                </div>
+                <div  class="momo-button">
+                    <button class="button">
+                        <!-- <input type="checkbox" id="show-momo" aria-label="Toggle MoMo form visibility"> -->
+                        <label for="show-momo" class="show-form-button">Show MoMo Payment Form</label>
+                    </button>
+                </div>
+                <div class="momo-payment-container">
+                    
+                    <div class="momo-payment-form">
+                        <form>
+                            <div>
+                                <h2>Mobile Money Payment</h2>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone-number">Phone Number</label>
+                                <input type="tel" id="phone-number" name="phone-number" placeholder="e.g., 0123456789" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="amount">Amount (GHS)</label>
+                                <input type="number" id="amount" name="amount" placeholder="0.00" step="0.01" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="network">Mobile Network</label>
+                                <select id="network" name="network" required>
+                                    <option value="">Select Network</option>
+                                    <option value="mtn">MTN MoMo</option>
+                                    <option value="vodafone">Vodafone Cash</option>
+                                    <option value="airteltigo">AirtelTigo Money</option>
+                                </select>
+                            </div>
+                            <div>
+                                <button type="submit" class="pay-button">Pay Now</button>
+                                <p class="security-info"><i class="lock-icon">🔒</i> Your transaction is secure</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <div class="spacer60"></div>
+
+        
+      <div class="footer">
+        <div class="logo-footer">
+            <img src="images/logos/supreme logo.png" alt="logo">
+        </div>
+        <div class="footer-phone-hours">
+            <span class="phone">
+                555 555 5555
+            </span>
+            <span class="hours">
+                10 am - midnight
+            </span>
+        </div>
+        <div class="link-wrapper">
+            <div class="nav-link">
+                <a href="index.html">Home</a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="nav-link">
+                <a href="menu.html">Menu</a>
+            </div>
+
+
+            <div class="nav-link">
+                <a href="Contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="social-media-icons-wrapper">
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+             <a href="#">
+               <i class="fa-brands fa-twitter"></i>
+            </a>
+             <a href="#">
+               <i class="fa-brands fa-facebook-f"></i>
+            </a>
+        </div>
+        <div class="copyright-wrapper">
+            &copy; 2018 Supreme Co-operation &#124; All Rights Reserved
+        </div>
+    </div>
+
+</body>
+
+</html>
